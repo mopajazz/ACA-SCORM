@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Welcome to Blue Ridge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--navy:#273A80;--navy-dark:#1c2a5e;--blue:#406DAA;--blue-50:#F3F6FB;--blue-100:#E6ECF8;--yellow:#FDB71A;--yellow-bg:#FFFBEE;--red:#E12526;--green:#2E7D32;--green-bg:#E8F5E9;--error:#C62828;--error-bg:#FFEBEE;--n-50:#FAFAFA;--n-100:#F5F5F5;--n-200:#EEEEEE;--n-300:#E0E0E0;--n-400:#BDBDBD;--n-600:#757575;--n-700:#616161;--n-800:#424242;--n-900:#212121;--font-body:'DM Sans',Arial,sans-serif;--font-display:'DM Serif Display',Georgia,serif;--sp-sm:6px;--sp-md:12px;--sp-lg:18px;--sp-xl:28px;--sp-2xl:42px;--sp-3xl:56px;--r-sm:4px;--r-md:8px;--r-lg:12px;--shadow-sm:0 2px 8px rgba(0,0,0,.08);--shadow-md:0 6px 18px rgba(0,0,0,.14);--focus-ring:0 0 0 3px #fff,0 0 0 5px var(--yellow)}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);font-size:16px;line-height:1.65;color:var(--n-900);background:var(--n-100);min-height:100vh;display:flex;flex-direction:column}p{margin-bottom:var(--sp-lg)}p:last-child{margin-bottom:0}strong{font-weight:700}:focus{outline:none}:focus-visible{outline:none;box-shadow:var(--focus-ring);border-radius:var(--r-sm)}.skip-link{position:absolute;left:-9999px;top:0;background:var(--yellow);color:var(--navy);padding:10px 16px;font-weight:700;border-radius:0 0 var(--r-md) 0;z-index:1000}.skip-link:focus{left:0}.site-header{background:var(--navy);border-bottom:4px solid var(--yellow);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.25)}.header-inner{max-width:1160px;margin:0 auto;padding:var(--sp-md) var(--sp-xl);display:flex;align-items:center;gap:var(--sp-lg)}.header-meta{flex:1}.course-tag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-bottom:2px}.header-meta h1{font-family:var(--font-display);color:#fff;font-size:1.05rem;line-height:1.25;font-weight:normal}.progress-bar-row{background:var(--navy-dark);padding:6px var(--sp-xl)}.progress-inner{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:var(--sp-md)}.progress-label{font-size:11px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;white-space:nowrap;min-width:80px}.progress-track{flex:1;height:6px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden}.progress-fill{height:100%;width:10%;background:var(--yellow);transition:width .25s ease}.progress-pct{font-size:11px;font-weight:700;color:var(--yellow);min-width:30px;text-align:right}.layout{display:flex;max-width:1160px;margin:var(--sp-xl) auto;gap:var(--sp-xl);padding:0 var(--sp-lg);width:100%;flex:1}.sidebar{width:240px;flex-shrink:0}.sidebar-nav{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow-sm);overflow:hidden;position:sticky;top:88px;border:1px solid var(--n-200)}.sidebar-nav-header{background:var(--navy);color:#fff;padding:var(--sp-md) var(--sp-lg);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.nav-list{list-style:none;margin:0;padding:0}.nav-item{display:flex;align-items:center;gap:var(--sp-md);padding:9px var(--sp-lg);font-size:12px;font-weight:500;color:var(--n-700);cursor:pointer;border:none;border-bottom:1px solid var(--n-200);background:#fff;transition:background .12s,color .12s;line-height:1.3;width:100%;text-align:left;font-family:inherit}.nav-item:last-child{border-bottom:none}.nav-item:hover:not([aria-disabled="true"]){background:var(--blue-50);color:var(--navy)}.nav-item[aria-current="page"]{background:var(--blue-100);color:var(--navy);font-weight:700}.nav-item[aria-disabled="true"]{color:var(--n-400);cursor:not-allowed}.nav-item.done{color:var(--green)}.nav-dot{width:22px;height:22px;border-radius:50%;border:2px solid currentColor;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:10px;font-weight:700}.nav-item[aria-current="page"] .nav-dot{background:var(--navy);color:#fff;border-color:var(--navy)}.nav-item.done .nav-dot{background:var(--green);color:#fff;border-color:var(--green);font-size:12px}.nav-item[aria-disabled="true"] .nav-dot{background:var(--n-200);color:var(--n-400);border-color:var(--n-300)}.main{flex:1;min-width:0}.main:focus{outline:none}.page{display:none;animation:fadeIn .25s ease}.page.active{display:block}@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.card{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow-sm);border:1px solid var(--n-200);margin-bottom:var(--sp-xl);overflow:hidden}.card-header{background:var(--navy);padding:var(--sp-xl);display:flex;align-items:center;gap:var(--sp-lg);border-bottom:3px solid var(--yellow)}.card-header-icon{width:44px;height:44px;background:rgba(253,183,26,.15);border:2px solid rgba(253,183,26,.3);border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}.card-header-text h2{font-family:var(--font-display);color:#fff;font-size:1.3rem;line-height:1.2;font-weight:normal}.card-header-text p{color:rgba(255,255,255,.75);font-size:13px;margin-top:2px;margin-bottom:0}.card-body{padding:var(--sp-xl)}.hero{background:var(--navy);border-radius:var(--r-lg);padding:var(--sp-3xl) var(--sp-2xl);margin-bottom:var(--sp-xl);position:relative;overflow:hidden;border:1px solid var(--n-200)}.hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 80% at 100% 0%,rgba(253,183,26,.14) 0%,transparent 60%),radial-gradient(ellipse 40% 60% at 0% 100%,rgba(64,109,170,.3) 0%,transparent 60%)}.hero-bg-icon{position:absolute;bottom:0;right:var(--sp-2xl);opacity:.08;font-size:9rem;line-height:1;user-select:none;pointer-events:none}.hero-content{position:relative;z-index:1;max-width:650px}.hero-eyebrow{display:inline-flex;align-items:center;background:rgba(253,183,26,.18);border:1px solid rgba(253,183,26,.35);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:700;color:var(--yellow);letter-spacing:.08em;text-transform:uppercase;margin-bottom:var(--sp-md)}.hero h2{font-family:var(--font-display);color:#fff;font-size:2rem;line-height:1.15;margin-bottom:var(--sp-md);font-weight:normal}.hero p{color:rgba(255,255,255,.85);font-size:.95rem;margin-bottom:0}.callout{border-radius:var(--r-md);padding:var(--sp-lg);margin:var(--sp-lg) 0;font-size:.92rem;display:flex;gap:var(--sp-md);align-items:flex-start}.callout-icon{font-size:1.1rem;flex-shrink:0;margin-top:1px;line-height:1}.callout.info{background:var(--blue-100);border-left:4px solid var(--blue);color:#1d3450}.callout.warn{background:var(--yellow-bg);border-left:4px solid var(--yellow);color:#664200}.callout.tip{background:var(--green-bg);border-left:4px solid var(--green);color:#1b4d1e}.callout.alert{background:var(--error-bg);border-left:4px solid var(--red);color:#7a0000}.section-head{display:flex;align-items:center;gap:var(--sp-md);margin:var(--sp-xl) 0 var(--sp-lg)}.section-head h3{font-family:var(--font-display);font-size:1rem;color:var(--navy);white-space:nowrap;font-weight:normal}.section-head hr{flex:1;border:none;border-top:2px solid var(--n-200)}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-lg);margin:var(--sp-lg) 0}.info-block{background:var(--blue-50);border:1px solid var(--blue-100);border-radius:var(--r-md);padding:var(--sp-lg)}.info-block h4{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--navy);margin-bottom:var(--sp-md)}.info-block ul{list-style:none;padding:0;margin:0}.info-block li{font-size:.88rem;color:var(--n-800);padding:3px 0 3px 18px;position:relative}.info-block li::before{content:'▸';color:var(--blue);position:absolute;left:0;top:.55em;font-size:.7rem;line-height:1}.aid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:var(--sp-md);margin:var(--sp-lg) 0}.aid-card{background:#fff;border:2px solid var(--n-200);border-radius:var(--r-md);padding:var(--sp-lg);transition:border-color .15s,box-shadow .15s}.aid-card:hover{border-color:var(--blue);box-shadow:var(--shadow-md)}.aid-icon{font-size:1.6rem;margin-bottom:var(--sp-sm);display:block}.aid-card h4{font-size:.92rem;font-weight:700;color:var(--navy);margin-bottom:4px}.aid-card p{font-size:.84rem;color:var(--n-700);line-height:1.45;margin-bottom:0}.sap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--sp-md);margin:var(--sp-lg) 0}.sap-item{background:var(--navy);border-radius:var(--r-md);padding:var(--sp-lg);text-align:center}.sap-num{font-family:var(--font-display);font-size:1.45rem;color:var(--yellow);line-height:1.1;margin-bottom:var(--sp-sm)}.sap-label{font-size:.78rem;color:rgba(255,255,255,.85);line-height:1.4}.contact-block{background:var(--n-50);border:1px solid var(--n-200);border-radius:var(--r-md);padding:var(--sp-lg);font-size:.92rem;margin-bottom:var(--sp-lg)}.contact-block h4{color:var(--navy);font-size:1rem;margin-bottom:var(--sp-sm)}.contact-row{display:flex;align-items:center;gap:var(--sp-md);padding:8px 0;font-size:.92rem;border-bottom:1px solid var(--n-200)}.contact-row:last-child{border-bottom:none}.contact-icon{font-size:1rem;flex-shrink:0;width:24px;text-align:center}.contact-row strong{color:var(--navy);min-width:90px}.step-list{list-style:none;padding:0;margin:var(--sp-lg) 0;counter-reset:step}.step-list li{position:relative;padding:var(--sp-lg) var(--sp-lg) var(--sp-lg) 64px;background:#fff;border:1px solid var(--n-200);border-radius:var(--r-md);margin-bottom:var(--sp-md);counter-increment:step}.step-list li::before{content:counter(step);position:absolute;left:var(--sp-lg);top:50%;transform:translateY(-50%);width:36px;height:36px;background:var(--navy);color:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.1rem;font-weight:bold}.step-list h4{color:var(--navy);font-size:.95rem;margin-bottom:4px}.step-list p{font-size:.88rem;color:var(--n-700);margin-bottom:0}a.ext-link,.ext-link{display:inline-flex;align-items:center;gap:4px;color:var(--blue);font-weight:600;cursor:pointer;background:none;border:none;padding:0;font-family:var(--font-body);font-size:inherit;text-decoration:underline;text-decoration-color:rgba(64,109,170,.4);text-underline-offset:2px;transition:color .12s}a.ext-link:hover,.ext-link:hover{color:var(--navy);text-decoration-color:var(--navy)}.quiz-q{background:#fff;border:1px solid var(--n-200);border-radius:var(--r-md);padding:var(--sp-xl);margin-bottom:var(--sp-lg);box-shadow:var(--shadow-sm)}.quiz-q fieldset{border:none;padding:0;margin:0}.quiz-q legend{display:block;width:100%}.q-label{font-size:10px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--sp-sm)}.q-stem{font-size:1rem;font-weight:600;color:var(--n-900);margin-bottom:var(--sp-lg);line-height:1.5}.q-opts{display:flex;flex-direction:column;gap:7px}.q-opt{display:flex;align-items:flex-start;gap:var(--sp-md);padding:11px var(--sp-lg);border:2px solid var(--n-200);border-radius:var(--r-md);cursor:pointer;font-size:.92rem;color:var(--n-800);transition:border-color .12s,background .12s;line-height:1.4;background:#fff;position:relative}.q-opt input[type="radio"]{position:absolute;opacity:0;width:1px;height:1px}.q-opt:hover{border-color:var(--navy);background:var(--blue-50)}.q-opt.selected{border-color:var(--navy);background:var(--blue-100);color:var(--navy);font-weight:500}.q-opt.correct{border-color:var(--green)!important;background:var(--green-bg)!important;color:#1b4d1e!important;font-weight:600}.q-opt.incorrect{border-color:var(--error)!important;background:var(--error-bg)!important;color:#7a0000!important}.q-radio{width:18px;height:18px;flex-shrink:0;margin-top:2px;border:2px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center}.q-opt.selected .q-radio::after,.q-opt.correct .q-radio::after,.q-opt.incorrect .q-radio::after{content:'';width:8px;height:8px;border-radius:50%;background:currentColor;display:block}.q-feedback{display:none;margin-top:var(--sp-md);padding:10px var(--sp-lg);border-radius:var(--r-sm);font-size:.9rem;line-height:1.5}.q-feedback.correct-fb{background:var(--green-bg);color:#1b4d1e;border-left:3px solid var(--green)}.q-feedback.incorrect-fb{background:var(--error-bg);color:#7a0000;border-left:3px solid var(--error)}.results-wrap{text-align:center;padding:var(--sp-3xl) var(--sp-xl);background:#fff;border:1px solid var(--n-200);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);margin-top:var(--sp-xl)}.results-icon{font-size:4rem;margin-bottom:var(--sp-md);display:block}.results-score{font-family:var(--font-display);font-size:3.5rem;line-height:1;margin-bottom:var(--sp-sm)}.results-score.pass{color:var(--green)}.results-score.fail{color:var(--error)}.results-msg{font-size:1.05rem;color:var(--n-700);margin-bottom:var(--sp-xl)}.finish-msg{background:var(--green-bg);border:1px solid var(--green);border-radius:var(--r-md);padding:var(--sp-lg);margin-top:var(--sp-lg);color:#1b4d1e;font-weight:600;text-align:center}.btn{display:inline-flex;align-items:center;gap:var(--sp-sm);padding:10px 22px;border-radius:var(--r-md);font-family:var(--font-body);font-size:.92rem;font-weight:600;cursor:pointer;border:2px solid transparent;transition:all .15s;line-height:1;white-space:nowrap}.btn-primary{background:var(--navy);color:#fff;border-color:var(--navy)}.btn-primary:hover{background:var(--navy-dark);border-color:var(--navy-dark)}.btn-secondary{background:#fff;color:var(--n-800);border-color:var(--n-300)}.btn-secondary:hover:not(:disabled){background:var(--n-100)}.btn-yellow{background:var(--yellow);color:var(--navy);border-color:var(--yellow);font-weight:700}.btn-yellow:hover{background:#e8a500;border-color:#e8a500}.btn:disabled{opacity:.45;cursor:not-allowed}.btn-placeholder{visibility:hidden}.nav-footer{display:flex;justify-content:space-between;align-items:center;padding:var(--sp-lg) 0 var(--sp-sm);gap:var(--sp-md)}.page-indicator{font-size:12px;font-weight:600;color:var(--n-600);letter-spacing:.04em;text-align:center}#submitError{display:none;color:var(--error);font-size:.9rem;margin-top:var(--sp-md);text-align:center;font-weight:600}@media (max-width:768px){.layout{flex-direction:column;padding:0 var(--sp-md)}.sidebar{width:100%}.sidebar-nav{position:static}.info-grid,.sap-grid{grid-template-columns:1fr}.aid-grid{grid-template-columns:1fr 1fr}.hero h2{font-size:1.5rem}.hero{padding:var(--sp-2xl) var(--sp-lg)}.card-header,.card-body{padding:var(--sp-lg)}.header-inner{padding:var(--sp-md) var(--sp-lg)}}@media (max-width:520px){.aid-grid{grid-template-columns:1fr}.nav-footer{align-items:stretch;flex-direction:column}.btn{justify-content:center;white-space:normal;line-height:1.25}}</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner"><div class="header-meta"><div class="course-tag">ACA-122 · College Transfer Success · Unit 1</div><h1>Welcome to Blue Ridge</h1></div></div>
+  <div class="progress-bar-row"><div class="progress-inner"><div class="progress-label" id="progressLabel">Page 1 of 10</div><div class="progress-track" role="progressbar" aria-label="Lesson progress" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100" id="progressTrack"><div class="progress-fill" id="progressFill" style="width:10%"></div></div><div class="progress-pct" id="progressPct">10%</div></div></div>
+</header>
+<div class="layout">
+  <aside class="sidebar" aria-label="Lesson navigation"><nav class="sidebar-nav" aria-label="Lesson sections"><div class="sidebar-nav-header" id="navHeader">Lesson Sections</div><ul class="nav-list" aria-labelledby="navHeader" id="navList"></ul></nav></aside>
+  <main class="main" id="main-content" tabindex="-1" role="main">
+<section class="page active" id="page-0" aria-labelledby="p0-title">
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">🏫</div>
+      <div class="card-header-text"><h2 id="p0-title">Welcome to Student Services</h2><p>Where to start when you need help</p></div>
+    </div>
+    <div class="card-body">
+      <div class="hero">
+        <div class="hero-bg-icon" aria-hidden="true">🏫</div>
+        <div class="hero-content">
+          <div class="hero-eyebrow">Unit 1 · Welcome to Blue Ridge</div>
+          <h2 id="p0-title">Student Services & Financial Aid</h2>
+          <p>Blue Ridge has people, offices, and tools designed to help you navigate college. This lesson shows you where to go for support, records, accessibility, money questions, and next steps.</p>
+        </div>
+      </div>
+      <div class="callout info"><span class="callout-icon" aria-hidden="true">📋</span><div><strong>Before you start:</strong> Move through each section in order. The knowledge check unlocks after you visit every content page. You need <strong>80%</strong> to complete the lesson.</div></div>
+      <div class="section-head"><h3>What you will cover</h3><hr aria-hidden="true"></div>
+      <div class="info-grid">
+        <div class="info-block"><h4>Student support</h4><ul><li>Counseling Services</li><li>Student Accessibility Services</li><li>Registrar's Office</li><li>Key campus contacts</li></ul></div>
+        <div class="info-block"><h4>Financial aid</h4><ul><li>Ways to pay for college</li><li>FAFSA and aid types</li><li>Satisfactory Academic Progress</li><li>Money management and office contacts</li></ul></div>
+      </div>
+      <p>Use the <strong>Next</strong> button below to move through the lesson.</p></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary btn-placeholder" type="button" aria-hidden="true" tabindex="-1"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 1 of 10</span><button class="btn btn-primary" data-next="1" type="button">Next: Counseling Services <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-1" aria-labelledby="p1-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">💬</div>
+      <div class="card-header-text"><h2 id="p1-title">Counseling Services</h2><p>Academic, career, personal, and crisis support</p></div>
+    </div>
+    <div class="card-body">
+      <p>Counseling Services is part of Student Services in the One-Stop Center in the Sink Building on the Henderson County Campus. Students may be seen by walk-in or appointment.</p>
+      <div class="info-grid">
+        <div class="info-block"><h4>How counseling helps</h4><ul><li>Academic counseling</li><li>Career counseling</li><li>Personal and crisis counseling</li><li>Connections to campus and community resources</li></ul></div>
+        <div class="info-block"><h4>Hours and locations</h4><ul><li>Henderson County Campus: Monday-Thursday, 8 a.m.-6 p.m.</li><li>Friday, 8 a.m.-4:30 p.m.</li><li>Transylvania County Campus: contact Student Services in the Straus Building</li></ul></div>
+      </div>
+      <div class="callout tip"><span class="callout-icon" aria-hidden="true">✓</span><div>Contact your counselor if you need help with academic probation, career goals, personal concerns, or finding community resources.</div></div>
+      <p><a class="ext-link" href="https://www.blueridge.edu/campus-life/student-services/counseling-services" target="_blank" rel="noopener noreferrer">Find a counselor <span aria-hidden="true">↗</span></a></p></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="0" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 2 of 10</span><button class="btn btn-primary" data-next="2" type="button">Next: Student Accessibility Services <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-2" aria-labelledby="p2-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">♿</div>
+      <div class="card-header-text"><h2 id="p2-title">Student Accessibility Services</h2><p>Equal access and accommodations</p></div>
+    </div>
+    <div class="card-body">
+      <p>Student Accessibility Services helps students with disabilities access educational opportunities at Blue Ridge. Students must register with the office to receive academic accommodations.</p>
+      <div class="section-head"><h3>Services may include</h3><hr aria-hidden="true"></div>
+      <div class="aid-grid">
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">⏱️</span><h4>Testing support</h4><p>Extended test-taking time and related academic accommodations.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">📘</span><h4>Accessible materials</h4><p>Course materials in formats that support access and learning.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">💻</span><h4>Assistive technology</h4><p>Technology resources and training when eligible.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">🤝</span><h4>Coordination</h4><p>Communication with faculty and staff to implement accommodations effectively.</p></div>
+      </div>
+      <div class="callout warn"><span class="callout-icon" aria-hidden="true">!</span><div>Accommodations are not retroactive. Register before classes start when possible.</div></div>
+      <div class="contact-block"><h4>Contact</h4><div class="contact-row"><span class="contact-icon" aria-hidden="true">📍</span><span><strong>Office:</strong> Sink Building, 180 West Campus Drive, Flat Rock, NC 28731</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">📞</span><span><strong>Phone:</strong> (828) 694-1813</span></div></div></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="1" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 3 of 10</span><button class="btn btn-primary" data-next="3" type="button">Next: Registrar’s Office <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-3" aria-labelledby="p3-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">🗂️</div>
+      <div class="card-header-text"><h2 id="p3-title">Registrar’s Office</h2><p>Records, registration, transcripts, and graduation</p></div>
+    </div>
+    <div class="card-body">
+      <p>The Registrar's Office maintains student academic records and curriculum registration. It is located in Student Services in the Sink Building on the Henderson County Campus.</p>
+      <div class="info-grid">
+        <div class="info-block"><h4>Common registrar needs</h4><ul><li>Course schedules and registration dates</li><li>Change of Program and data-change forms</li><li>Graduation evaluations and graduation applications</li><li>Transcript requests</li></ul></div>
+        <div class="info-block"><h4>Remember</h4><ul><li>You create your class schedule with your advisor.</li><li>Apply for graduation when you register for your last semester.</li><li>Forms are available through the Registrar's Office and online.</li></ul></div>
+      </div>
+      <div class="contact-block"><h4>Contact</h4><div class="contact-row"><span class="contact-icon" aria-hidden="true">📍</span><span><strong>Office:</strong> Sink Building Room 121</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">📞</span><span><strong>Phone:</strong> (828) 694-1794</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">✉️</span><span><strong>Email:</strong> registrar@blueridge.edu</span></div></div></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="2" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 4 of 10</span><button class="btn btn-primary" data-next="4" type="button">Next: Financial Aid Overview <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-4" aria-labelledby="p4-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">💵</div>
+      <div class="card-header-text"><h2 id="p4-title">Financial Aid Overview</h2><p>How students pay for college</p></div>
+    </div>
+    <div class="card-body">
+      <p>Financial aid can help students pay tuition, fees, and other educational expenses. Blue Ridge students may use a mix of grants, scholarships, work study, payment plans, employer support, savings, or loans.</p>
+      <div class="sap-grid">
+        <div class="sap-item"><div class="sap-num">Grants</div><div class="sap-label">Need-based aid that generally does not need to be repaid</div></div>
+        <div class="sap-item"><div class="sap-num">Scholarships</div><div class="sap-label">Awards from Blue Ridge, foundations, or outside organizations</div></div>
+        <div class="sap-item"><div class="sap-num">Work</div><div class="sap-label">Federal Work Study and other employment options</div></div>
+      </div>
+      <div class="callout warn"><span class="callout-icon" aria-hidden="true">!</span><div>Be careful with high-interest credit cards or loans. Talk with Financial Aid before choosing an option that creates long-term debt.</div></div></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="3" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 5 of 10</span><button class="btn btn-primary" data-next="5" type="button">Next: Types of Aid <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-5" aria-labelledby="p5-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">🎓</div>
+      <div class="card-header-text"><h2 id="p5-title">Types of Aid</h2><p>Grants, scholarships, work study, and loans</p></div>
+    </div>
+    <div class="card-body">
+      <div class="aid-grid">
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">🏛️</span><h4>Federal and state grants</h4><p>Need-based aid tied to FAFSA information. Grants generally do not need to be repaid.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">⭐</span><h4>Scholarships</h4><p>Scholarships may come from Blue Ridge, the Educational Foundation, or outside organizations.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">🧰</span><h4>Work Study</h4><p>Part-time campus employment for eligible students. Jobs are posted through the college.</p></div>
+        <div class="aid-card"><span class="aid-icon" aria-hidden="true">📄</span><h4>Federal Direct Loans</h4><p>Loans must be repaid with interest. Repayment is usually deferred while enrolled at least half-time.</p></div>
+      </div>
+      <p><a class="ext-link" href="https://www.blueridge.edu/paying-for-college/scholarships/" target="_blank" rel="noopener noreferrer">Scholarship information <span aria-hidden="true">↗</span></a></p></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="4" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 6 of 10</span><button class="btn btn-primary" data-next="6" type="button">Next: Apply for Financial Aid <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-6" aria-labelledby="p6-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">🧾</div>
+      <div class="card-header-text"><h2 id="p6-title">Apply for Financial Aid</h2><p>Start with FAFSA</p></div>
+    </div>
+    <div class="card-body">
+      <p>The FAFSA is the main application used to determine eligibility for many forms of financial aid. Blue Ridge's federal school code is <strong>009684</strong>.</p>
+      <ol class="step-list">
+        <li><h4>Complete the FAFSA</h4><p>Use accurate tax and household information so your eligibility can be reviewed.</p></li>
+        <li><h4>Watch for follow-up requests</h4><p>Financial Aid may need extra documents before your award can be finalized.</p></li>
+        <li><h4>Ask questions early</h4><p>Financial Aid can help you understand next steps, deadlines, and award notices.</p></li>
+      </ol>
+      <p><a class="ext-link" href="https://www.blueridge.edu/paying-for-college/financial-aid/applying-for-financial-aid/" target="_blank" rel="noopener noreferrer">Apply for financial aid <span aria-hidden="true">↗</span></a></p></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="5" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 7 of 10</span><button class="btn btn-primary" data-next="7" type="button">Next: Grades and Aid <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-7" aria-labelledby="p7-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">📈</div>
+      <div class="card-header-text"><h2 id="p7-title">Grades and Aid</h2><p>Satisfactory Academic Progress</p></div>
+    </div>
+    <div class="card-body">
+      <p>Financial aid is connected to academic progress. Blue Ridge tracks Satisfactory Academic Progress, often called SAP, in MyBlueRidge.</p>
+      <div class="sap-grid">
+        <div class="sap-item"><div class="sap-num">67%</div><div class="sap-label">Pass at least 67% of attempted classes</div></div>
+        <div class="sap-item"><div class="sap-num">2.0</div><div class="sap-label">Maintain at least a 2.0 cumulative GPA</div></div>
+        <div class="sap-item"><div class="sap-num">Time</div><div class="sap-label">Stay within maximum timeframe rules</div></div>
+      </div>
+      <div class="callout alert"><span class="callout-icon" aria-hidden="true">!</span><div>Before withdrawing from or failing a class, talk with Financial Aid. A schedule change can affect current or future aid eligibility.</div></div></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="6" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 8 of 10</span><button class="btn btn-primary" data-next="8" type="button">Next: Money Resources and Contacts <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-8" aria-labelledby="p8-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">☎️</div>
+      <div class="card-header-text"><h2 id="p8-title">Money Resources and Contacts</h2><p>Where to get financial aid help</p></div>
+    </div>
+    <div class="card-body">
+      <p>Financial Aid can help you understand aid options, forms, deadlines, SAP, and money-management resources.</p>
+      <div class="contact-block"><h4>Financial Aid Office</h4><div class="contact-row"><span class="contact-icon" aria-hidden="true">📍</span><span><strong>Office:</strong> Student Services, Sink Building, Henderson County Campus</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">📞</span><span><strong>Phone:</strong> (828) 694-1816</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">💬</span><span><strong>Text:</strong> (828) 600-4955</span></div><div class="contact-row"><span class="contact-icon" aria-hidden="true">✉️</span><span><strong>Email:</strong> finaid@blueridge.edu</span></div></div>
+      <div class="info-grid">
+        <div class="info-block"><h4>Useful links</h4><ul><li><a class="ext-link" href="https://www.blueridge.edu/paying-for-college/financial-aid/manage-your-money/" target="_blank" rel="noopener noreferrer">Manage your money</a></li><li><a class="ext-link" href="https://www.blueridge.edu/paying-for-college/financial-aid/financial-aid-faqs/" target="_blank" rel="noopener noreferrer">Financial Aid FAQs</a></li></ul></div>
+        <div class="info-block"><h4>Ask about</h4><ul><li>FAFSA next steps</li><li>Scholarships and grants</li><li>SAP warnings</li><li>Payment questions</li></ul></div>
+      </div></div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="7" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 9 of 10</span><button class="btn btn-primary" data-next="9" type="button">Next: Knowledge Check <span aria-hidden="true">→</span></button></nav>
+</section>
+<section class="page" id="page-9" aria-labelledby="p9-title" hidden>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-header-icon" aria-hidden="true">✅</div>
+      <div class="card-header-text"><h2 id="p9-title">Knowledge Check</h2><p>Five questions · 80% to pass · You can retake it</p></div>
+    </div>
+    <div class="card-body">
+      <p>Answer each question, then select <strong>Submit quiz</strong>. You will see your score and feedback.</p>
+      <div class="quiz-q">
+        <fieldset>
+          <legend>
+            <div class="q-label">Question 1 of 5</div>
+            <div class="q-stem">Which office should you contact for academic, career, personal, or crisis counseling?</div>
+          </legend>
+          <div class="q-opts" role="radiogroup" aria-required="true">
+            <label class="q-opt"><input type="radio" name="q1" value="a"><span class="q-radio" aria-hidden="true"></span><span>Registrar’s Office</span></label>
+            <label class="q-opt"><input type="radio" name="q1" value="b"><span class="q-radio" aria-hidden="true"></span><span>Counseling Services</span></label>
+            <label class="q-opt"><input type="radio" name="q1" value="c"><span class="q-radio" aria-hidden="true"></span><span>Financial Aid Office</span></label>
+            <label class="q-opt"><input type="radio" name="q1" value="d"><span class="q-radio" aria-hidden="true"></span><span>Campus Security</span></label>
+          </div>
+          <div class="q-feedback" id="fb-q1" role="status" aria-live="polite"></div>
+        </fieldset>
+      </div>
+<div class="quiz-q">
+        <fieldset>
+          <legend>
+            <div class="q-label">Question 2 of 5</div>
+            <div class="q-stem">Which statement about Student Accessibility Services is true?</div>
+          </legend>
+          <div class="q-opts" role="radiogroup" aria-required="true">
+            <label class="q-opt"><input type="radio" name="q2" value="a"><span class="q-radio" aria-hidden="true"></span><span>Instructors will ask every student if they need accommodations</span></label>
+            <label class="q-opt"><input type="radio" name="q2" value="b"><span class="q-radio" aria-hidden="true"></span><span>Accommodations are automatically retroactive</span></label>
+            <label class="q-opt"><input type="radio" name="q2" value="c"><span class="q-radio" aria-hidden="true"></span><span>Students must register to receive accommodations</span></label>
+            <label class="q-opt"><input type="radio" name="q2" value="d"><span class="q-radio" aria-hidden="true"></span><span>Only Henderson County Campus students can use services</span></label>
+          </div>
+          <div class="q-feedback" id="fb-q2" role="status" aria-live="polite"></div>
+        </fieldset>
+      </div>
+<div class="quiz-q">
+        <fieldset>
+          <legend>
+            <div class="q-label">Question 3 of 5</div>
+            <div class="q-stem">When should students apply for graduation?</div>
+          </legend>
+          <div class="q-opts" role="radiogroup" aria-required="true">
+            <label class="q-opt"><input type="radio" name="q3" value="a"><span class="q-radio" aria-hidden="true"></span><span>When they register for their last semester of classes</span></label>
+            <label class="q-opt"><input type="radio" name="q3" value="b"><span class="q-radio" aria-hidden="true"></span><span>After final grades post</span></label>
+            <label class="q-opt"><input type="radio" name="q3" value="c"><span class="q-radio" aria-hidden="true"></span><span>Only after transferring</span></label>
+            <label class="q-opt"><input type="radio" name="q3" value="d"><span class="q-radio" aria-hidden="true"></span><span>Only when an advisor sends a reminder</span></label>
+          </div>
+          <div class="q-feedback" id="fb-q3" role="status" aria-live="polite"></div>
+        </fieldset>
+      </div>
+<div class="quiz-q">
+        <fieldset>
+          <legend>
+            <div class="q-label">Question 4 of 5</div>
+            <div class="q-stem">What is Blue Ridge’s federal school code for FAFSA?</div>
+          </legend>
+          <div class="q-opts" role="radiogroup" aria-required="true">
+            <label class="q-opt"><input type="radio" name="q4" value="a"><span class="q-radio" aria-hidden="true"></span><span>009684</span></label>
+            <label class="q-opt"><input type="radio" name="q4" value="b"><span class="q-radio" aria-hidden="true"></span><span>6941816</span></label>
+            <label class="q-opt"><input type="radio" name="q4" value="c"><span class="q-radio" aria-hidden="true"></span><span>180121</span></label>
+            <label class="q-opt"><input type="radio" name="q4" value="d"><span class="q-radio" aria-hidden="true"></span><span>28731</span></label>
+          </div>
+          <div class="q-feedback" id="fb-q4" role="status" aria-live="polite"></div>
+        </fieldset>
+      </div>
+<div class="quiz-q">
+        <fieldset>
+          <legend>
+            <div class="q-label">Question 5 of 5</div>
+            <div class="q-stem">Before withdrawing from or failing a class, why should you contact Financial Aid?</div>
+          </legend>
+          <div class="q-opts" role="radiogroup" aria-required="true">
+            <label class="q-opt"><input type="radio" name="q5" value="a"><span class="q-radio" aria-hidden="true"></span><span>Schedule changes can affect aid eligibility</span></label>
+            <label class="q-opt"><input type="radio" name="q5" value="b"><span class="q-radio" aria-hidden="true"></span><span>Financial Aid creates your class schedule</span></label>
+            <label class="q-opt"><input type="radio" name="q5" value="c"><span class="q-radio" aria-hidden="true"></span><span>The Registrar cannot help with forms</span></label>
+            <label class="q-opt"><input type="radio" name="q5" value="d"><span class="q-radio" aria-hidden="true"></span><span>Loans are always cancelled automatically</span></label>
+          </div>
+          <div class="q-feedback" id="fb-q5" role="status" aria-live="polite"></div>
+        </fieldset>
+      </div>
+      <div style="text-align:center;margin-top:var(--sp-xl)">
+        <button id="submitBtn" class="btn btn-yellow" type="button">Submit quiz</button>
+        <div id="submitError" role="alert" aria-live="assertive"></div>
+      </div>
+      <div class="results-wrap" id="results" tabindex="-1" hidden aria-labelledby="resultsScore">
+        <span class="results-icon" id="resultsIcon" aria-hidden="true">🎉</span>
+        <div class="results-score" id="resultsScore">0%</div>
+        <p class="results-msg" id="resultsMsg"></p>
+        <div style="display:flex;gap:var(--sp-md);justify-content:center;flex-wrap:wrap">
+          <button id="retakeBtn" class="btn btn-primary" type="button" style="display:none"><span aria-hidden="true">↻</span> Retake quiz</button>
+          <button id="finishBtn" class="btn btn-yellow" type="button" style="display:none">Finish lesson <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="finish-msg" id="finishMsg" tabindex="-1" hidden role="status" aria-live="polite">✓ Lesson complete. Your results have been recorded.</div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav-footer" aria-label="Page navigation"><button class="btn btn-secondary" data-prev="8" type="button"><span aria-hidden="true">←</span> Back</button><span class="page-indicator">Page 10 of 10</span><button id="footerFinishBtn" class="btn btn-secondary" type="button" disabled>Submit quiz to finish</button></nav>
+</section>
+  </main>
+</div>
+<script>(function(){var PAGES=[{"title":"Welcome to Student Services"},{"title":"Counseling Services"},{"title":"Student Accessibility Services"},{"title":"Registrar’s Office"},{"title":"Financial Aid Overview"},{"title":"Types of Aid"},{"title":"Apply for Financial Aid"},{"title":"Grades and Aid"},{"title":"Money Resources and Contacts"},{"title":"Knowledge Check"}],TOTAL=PAGES.length,current=0,unlocked=[true].concat(new Array(TOTAL-1).fill(false)),visited=new Array(TOTAL).fill(false),quizPassed=false,quizScore=0,api=null;visited[0]=true;if(!Array.prototype.fill){Array.prototype.fill=function(v){for(var i=0;i<this.length;i++)this[i]=v;return this}}if(window.Element&&!Element.prototype.matches){Element.prototype.matches=Element.prototype.msMatchesSelector||Element.prototype.webkitMatchesSelector}function forEachNode(n,cb){for(var i=0;i<n.length;i++)cb(n[i],i)}function addHandler(el,t,h){if(!el)return;if(el.addEventListener)el.addEventListener(t,h,false);else if(el.attachEvent)el.attachEvent('on'+t,function(){h.call(el,window.event)});else el['on'+t]=function(e){return h.call(el,e||window.event)}}function cancelEvent(e){e=e||window.event;if(e.preventDefault)e.preventDefault();e.returnValue=false;if(e.stopPropagation)e.stopPropagation();e.cancelBubble=true}function closest(el,s){if(el&&el.nodeType!==1)el=el.parentElement||el.parentNode;while(el&&el.nodeType===1){if(el.matches&&el.matches(s))return el;el=el.parentElement||el.parentNode}return null}function scrollToTop(){try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){window.scrollTo(0,0)}}function scrollToElement(el,b){if(!el)return;try{el.scrollIntoView({behavior:'smooth',block:b||'start'})}catch(e){el.scrollIntoView(true)}}function allContentVisited(){for(var i=0;i<TOTAL-1;i++){if(!visited[i])return false}return true}function updateUnlocks(){unlocked[0]=true;for(var i=1;i<TOTAL-1;i++)unlocked[i]=!!visited[i-1];unlocked[TOTAL-1]=allContentVisited()}function findAPI(win){var tries=0;while(win&&!win.API&&win.parent&&win.parent!==win&&tries<10){tries++;win=win.parent}return win?win.API:null}function initSCORM(){try{api=findAPI(window)||(window.opener?findAPI(window.opener):null);if(api){api.LMSInitialize('');var status=api.LMSGetValue('cmi.core.lesson_status');if(!status||status==='not attempted'){api.LMSSetValue('cmi.core.lesson_status','incomplete');api.LMSCommit('')}var loc=api.LMSGetValue('cmi.core.lesson_location');if(loc&&!isNaN(parseInt(loc,10))){var idx=parseInt(loc,10);if(idx>=0&&idx<TOTAL){for(var i=0;i<=idx;i++){visited[i]=true}current=idx}}updateUnlocks()}}catch(e){}}function scormSetLocation(idx){try{if(api){api.LMSSetValue('cmi.core.lesson_location',String(idx));api.LMSCommit('')}}catch(e){}}function scormFinish(passed,scorePct){try{if(api){api.LMSSetValue('cmi.core.score.raw',String(scorePct));api.LMSSetValue('cmi.core.score.min','0');api.LMSSetValue('cmi.core.score.max','100');api.LMSSetValue('cmi.core.lesson_status',passed?'passed':'failed');api.LMSCommit('')}}catch(e){}}addHandler(window,'beforeunload',function(){try{if(api){api.LMSSetValue('cmi.core.exit','suspend');api.LMSCommit('');api.LMSFinish('')}}catch(e){}});var navList=document.getElementById('navList');function buildNav(){navList.innerHTML='';forEachNode(PAGES,function(p,idx){var li=document.createElement('li'),btn=document.createElement('button');btn.className='nav-item';btn.type='button';btn.setAttribute('data-target',idx);addHandler(btn,'click',function(){goTo(idx,true)});var dot=document.createElement('span');dot.className='nav-dot';dot.setAttribute('aria-hidden','true');dot.textContent=String(idx+1);var lbl=document.createElement('span');lbl.textContent=p.title;btn.appendChild(dot);btn.appendChild(lbl);li.appendChild(btn);navList.appendChild(li)});refreshNav()}function refreshNav(){var items=navList.querySelectorAll('.nav-item');forEachNode(items,function(btn,idx){btn.classList.remove('done');btn.removeAttribute('aria-current');btn.removeAttribute('aria-disabled');btn.disabled=false;var dot=btn.querySelector('.nav-dot');if(unlocked[idx]===false){btn.setAttribute('aria-disabled','true');btn.disabled=true;dot.textContent=String(idx+1)}else if(idx===current){btn.setAttribute('aria-current','page');dot.textContent=String(idx+1)}else if(visited[idx]){btn.classList.add('done');dot.textContent='✓'}else{dot.textContent=String(idx+1)}})}function goTo(idx,focusMain){if(idx<0||idx>=TOTAL)return;updateUnlocks();if(unlocked[idx]===false)return;visited[current]=true;visited[idx]=true;updateUnlocks();current=idx;forEachNode(document.querySelectorAll('.page'),function(p){p.classList.remove('active');p.setAttribute('hidden','')});var cur=document.getElementById('page-'+idx);cur.classList.add('active');cur.removeAttribute('hidden');var pct=Math.round(((idx+1)/TOTAL)*100);document.getElementById('progressFill').style.width=pct+'%';document.getElementById('progressPct').textContent=pct+'%';document.getElementById('progressLabel').textContent='Page '+(idx+1)+' of '+TOTAL;document.getElementById('progressTrack').setAttribute('aria-valuenow',pct);refreshNav();scormSetLocation(idx);if(focusMain){var main=document.getElementById('main-content');main.focus();scrollToTop()}}function bindDirectControls(){forEachNode(document.querySelectorAll('[data-next]'),function(btn){addHandler(btn,'click',function(e){cancelEvent(e);goTo(parseInt(btn.getAttribute('data-next'),10),true)})});forEachNode(document.querySelectorAll('[data-prev]'),function(btn){addHandler(btn,'click',function(e){cancelEvent(e);goTo(parseInt(btn.getAttribute('data-prev'),10),true)})});addHandler(document.getElementById('submitBtn'),'click',function(e){cancelEvent(e);gradeQuiz()});addHandler(document.getElementById('retakeBtn'),'click',function(e){cancelEvent(e);retakeQuiz()});addHandler(document.getElementById('finishBtn'),'click',function(e){cancelEvent(e);finishLesson()});addHandler(document.getElementById('footerFinishBtn'),'click',function(e){cancelEvent(e);if(quizPassed)finishLesson();else{var sb=document.getElementById('submitBtn');if(sb&&sb.disabled)retakeQuiz();else if(sb)sb.focus()}})}addHandler(document,'change',function(e){e=e||window.event;if(e.target&&e.target.matches&&e.target.matches('input[type="radio"][name^="q"]')){forEachNode(document.querySelectorAll('input[name="'+e.target.name+'"]'),function(input){if(!input.disabled){var o=closest(input,'.q-opt');if(o)o.classList.remove('selected')}});var opt=closest(e.target,'.q-opt');if(opt)opt.classList.add('selected')}});var QUIZ_KEY={"q1":"b","q2":"c","q3":"a","q4":"a","q5":"a"};var QUIZ_FB={"q1":{"correct":"Correct. Counseling Services supports academic, career, personal, and crisis concerns.","incorrect":"Counseling Services is the office for academic, career, personal, and crisis counseling."},"q2":{"correct":"Correct. Students must register with Student Accessibility Services to receive accommodations.","incorrect":"Students must register with Student Accessibility Services to receive accommodations."},"q3":{"correct":"Correct. Students should apply for graduation when they register for their last semester.","incorrect":"Students should apply for graduation when they register for their last semester."},"q4":{"correct":"Correct. Blue Ridge’s federal school code is 009684.","incorrect":"Blue Ridge’s federal school code is 009684."},"q5":{"correct":"Correct. Withdrawing or failing can affect Satisfactory Academic Progress and aid eligibility.","incorrect":"Withdrawing or failing can affect Satisfactory Academic Progress and aid eligibility."}};function gradeQuiz(){var qs=["q1","q2","q3","q4","q5"],answered=qs.every(function(q){return document.querySelector('input[name="'+q+'"]:checked')});var errEl=document.getElementById('submitError');if(!answered){errEl.style.display='block';errEl.textContent='Please answer every question before submitting.';return}errEl.style.display='none';var correct=0;qs.forEach(function(q){var sel=document.querySelector('input[name="'+q+'"]:checked'),val=sel.value,isRight=val===QUIZ_KEY[q];if(isRight)correct++;forEachNode(document.querySelectorAll('input[name="'+q+'"]'),function(input){var opt=closest(input,'.q-opt');opt.classList.remove('selected','correct','incorrect');if(input.value===QUIZ_KEY[q])opt.classList.add('correct');else if(input.checked)opt.classList.add('incorrect');input.disabled=true});var fb=document.getElementById('fb-'+q);fb.style.display='block';fb.className='q-feedback '+(isRight?'correct-fb':'incorrect-fb');fb.textContent=isRight?QUIZ_FB[q].correct:QUIZ_FB[q].incorrect});quizScore=Math.round((correct/qs.length)*100);quizPassed=quizScore>=80;var res=document.getElementById('results');res.hidden=false;document.getElementById('resultsIcon').textContent=quizPassed?'🎉':'📝';var scoreEl=document.getElementById('resultsScore');scoreEl.textContent=quizScore+'%';scoreEl.className='results-score '+(quizPassed?'pass':'fail');document.getElementById('resultsMsg').textContent=quizPassed?'Great work! You met the 80% mastery requirement ('+correct+' of '+qs.length+' correct).':'You scored below 80% ('+correct+' of '+qs.length+' correct). Review the lesson and try again.';document.getElementById('retakeBtn').style.display=quizPassed?'none':'inline-flex';document.getElementById('finishBtn').style.display=quizPassed?'inline-flex':'none';document.getElementById('submitBtn').disabled=true;var footerFinish=document.getElementById('footerFinishBtn');if(footerFinish){footerFinish.disabled=false;footerFinish.classList.remove('btn-secondary','btn-primary','btn-yellow');if(quizPassed){footerFinish.classList.add('btn-yellow');footerFinish.innerHTML='Finish lesson <span aria-hidden="true">→</span>'}else{footerFinish.classList.add('btn-primary');footerFinish.innerHTML='<span aria-hidden="true">↻</span> Retake quiz'}}scormFinish(quizPassed,quizScore);res.focus();scrollToElement(res,'start')}function retakeQuiz(){["q1","q2","q3","q4","q5"].forEach(function(q){forEachNode(document.querySelectorAll('input[name="'+q+'"]'),function(input){input.checked=false;input.disabled=false;var opt=closest(input,'.q-opt');if(opt)opt.classList.remove('selected','correct','incorrect')});var fb=document.getElementById('fb-'+q);fb.style.display='none';fb.textContent=''});document.getElementById('results').hidden=true;document.getElementById('finishMsg').hidden=true;document.getElementById('submitBtn').disabled=false;document.getElementById('submitError').style.display='none';var footerFinish=document.getElementById('footerFinishBtn');if(footerFinish){footerFinish.disabled=true;footerFinish.classList.remove('btn-yellow','btn-primary');footerFinish.classList.add('btn-secondary');footerFinish.innerHTML='Submit quiz to finish'}var first=document.querySelector('input[name="q1"]');if(first)first.focus()}function finishLesson(){if(!quizPassed)return;scormFinish(true,quizScore);try{if(api){api.LMSSetValue('cmi.core.exit','');api.LMSCommit('');api.LMSFinish('');api=null}}catch(e){}var msg=document.getElementById('finishMsg');msg.hidden=false;msg.focus();scrollToElement(msg,'center');document.getElementById('finishBtn').disabled=true;var footerFinish=document.getElementById('footerFinishBtn');if(footerFinish){footerFinish.disabled=true;footerFinish.innerHTML='✓ Lesson complete'}}initSCORM();bindDirectControls();buildNav();goTo(current,false);})();</script>
+</body>
+</html>
